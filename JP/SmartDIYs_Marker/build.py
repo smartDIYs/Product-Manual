@@ -48,6 +48,7 @@ BROWSERS = [
 PRINT_CSS = """
 @page { size: A4; margin: 15mm 15mm 18mm 15mm;
         @bottom-center { content: counter(page); font-size: 8pt; color: #000; } }
+@page :first { @bottom-center { content: none; } }   /* 表紙にはページ番号を出さない */
 body { margin: 0; }
 """
 

@@ -5,24 +5,6 @@
 本書は、SmartDIYs のレーザーマーカーで刻印データを作成し、加工を行うためのソフトウェア「SmartDIYs Marker」の操作マニュアルです。<br>
 ご利用前に、本書と加工機本体の製品マニュアルを必ずお読みください。
 
-<div class="annotation" style="font-size:0.85em; padding: 5px 10px">
-
-**加工機の製品マニュアル**
-
-LM110F / LM110M（扉前開きタイプ）<br>
-<span style="padding-left:1em">https://www.smartdiys.com/assets/pdf/fiber-laser-marking-machine-lm110f-lm110m-manual.pdf</span><br>
-LM110F / LM110M（扉持ち上げタイプ）<br>
-<span style="padding-left:1em">https://www.smartdiys.com/assets/pdf/LM110F-LM110M_Manual.pdf</span><br>
-LM110C<br>
-<span style="padding-left:1em">https://www.smartdiys.com/assets/pdf/fiber-laser-marking-machine-lm110c-manual.pdf</span><br>
-LM140R<br>
-<span style="padding-left:1em">https://www.smartdiys.com/assets/pdf/co2-laser-marking-machine-lm140r-manual.pdf</span><br>
-LM110U<br>
-<span style="padding-left:1em">https://www.smartdiys.com/assets/pdf/uv-laser-marking-machine-lm110u-jpt-manual.pdf</span>
-
-
-</div>
-
 
 ## SmartDIYs Marker の特徴
 
