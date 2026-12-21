@@ -19,7 +19,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/variable_text_panel.png" width="230px"/>
+<img src="../images/variable_text_panel.png" width="230px"/>
 
 テキストの中では、変数を `{名前}` の形で記述します。例えば `No.{serial}` は、刻印するときに `No.0012` のように置き換わります。
 
@@ -42,7 +42,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/variable_counter.png" width="330px"/>
+<img src="../images/variable_counter.png" width="330px"/>
 
 メニューの「編集」>「変数...」、または「テキスト」欄の「変数を編集...」で開きます。<br>
 「変数を編集...」で開くと、カーソル位置の変数が選択された状態で開きます。
@@ -82,7 +82,7 @@
 
 ## 日付と時刻
 
-<img src="./images/variable_datetime.png" width="450px"/>
+<img src="../images/variable_datetime.png" width="450px"/>
 
 加工したときの日付・時刻を刻印します。
 
@@ -130,7 +130,7 @@
 
 ### コード表
 
-<img src="./images/variable_date_codes.png" width="500px"/>
+<img src="../images/variable_date_codes.png" width="500px"/>
 
 年・月・日・時を、数字の代わりに指定したコード（1 月 → A など）で出力します。ロット番号などに使います。
 
@@ -174,7 +174,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/variable_table.png" width="330px"/>
+<img src="../images/variable_table.png" width="330px"/>
 
 CSV / Excel では、使う列を `{名前.見出し}` または `{名前.列番号}` で指定します。例: `{meibo.氏名}`、`{meibo.2}`<br>
 `{名前}` とだけ記述すると、行全体（区切りの文字でつながったまま）が入ります。

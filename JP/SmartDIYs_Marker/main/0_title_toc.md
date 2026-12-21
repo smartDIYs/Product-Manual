@@ -16,7 +16,7 @@ puppeteer:
 
 <div style="height:100px"></div>
 <div align="center">
-<img src="images/quickstart_done.png" width=520px />
+<img src="../images/quickstart_done.png" width=520px />
 </div>
 <div style="height:100px"></div>
 
@@ -31,7 +31,7 @@ puppeteer:
 <div style="height:10px"></div>
 
 <div align="center">
-<img src="./images/_smartdiys_logo.svg" width=20%>
+<img src="../images/_smartdiys_logo.svg" width=20%>
 </div>
 
 

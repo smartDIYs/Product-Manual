@@ -5,7 +5,7 @@
 
 ## メイン画面
 
-<img src="./images/screen_main.png" width="100%"/>
+<img src="../images/screen_main.png" width="100%"/>
 
 <div style="font-size:0.9em">
 
@@ -42,7 +42,7 @@
 
 ### 加工機と加工ボタン
 
-<img src="./images/quickstart_connection.png" width="300px"/>
+<img src="../images/quickstart_connection.png" width="300px"/>
 
 **加工機**<br>
 1 行目に加工機名・レンズ・拡張軸、2 行目に接続の状態を表示します。左端の色の帯でも接続の状態がわかります。
@@ -53,7 +53,7 @@
 「加工回数」をクリックすると、回数の変更と、加工回数の上限を設定できます。上限に達すると加工を開始できません。<br>
 「推定時間」は、データを編集するたびに計算し直します。実際にかかった時間は、加工の後にステータスバーに表示されます。
 
-<img src="./images/quickstart_mark_buttons.png" width="420px"/>
+<img src="../images/quickstart_mark_buttons.png" width="420px"/>
 
 | ボタン | キー | 内容 |
 |-----|:---:|-----|
@@ -73,7 +73,7 @@
 
 ### ツールバー
 
-<img src="./images/screen_toolbar.png" width="100%"/>
+<img src="../images/screen_toolbar.png" width="100%"/>
 
 左から順に、次の操作を行います。
 
@@ -92,17 +92,17 @@
 
 | | ツール | <nobr>キー</nobr> | 内容 |
 |:---:|-----|:---:|-----|
-| <img src="./images/screen_tool_select.png" width="22px"/> | 選択 | V | オブジェクトを選択・移動・拡大縮小・回転します。 |
-| <img src="./images/screen_tool_pan.png" width="22px"/> | 移動 | H | ドラッグして表示する範囲を動かします。ほかのツールでも、Space キーを押しながらドラッグすると動かせます。 |
-| <img src="./images/screen_tool_zoom.png" width="22px"/> | ズーム | Z | クリックで拡大、Alt キー（macOS では Option キー）を押しながらクリックで縮小します。 |
-| <img src="./images/screen_tool_rect.png" width="22px"/> | 矩形 | | 四角形を作成します。 |
-| <img src="./images/screen_tool_circle.png" width="22px"/> | 楕円 | | 円・楕円を作成します。 |
-| <img src="./images/screen_tool_line.png" width="22px"/> | 直線 | | 直線を作成します。 |
-| <img src="./images/screen_tool_polygon.png" width="22px"/> | 多角形 | | 多角形を作成します。 |
-| <img src="./images/screen_tool_text.png" width="22px"/> | <nobr>テキスト</nobr> | | 文字を作成します。 |
-| <img src="./images/screen_tool_barcode.png" width="22px"/> | <nobr>バーコード</nobr> | | バーコードを作成します。 |
-| <img src="./images/screen_tool_qr.png" width="22px"/> | QR | | QR コードなどの 2 次元コードを作成します。 |
-| <img src="./images/screen_tool_image.png" width="22px"/> | 画像 | | 画像ファイルを読み込んで配置します。 |
+| <img src="../images/screen_tool_select.png" width="22px"/> | 選択 | V | オブジェクトを選択・移動・拡大縮小・回転します。 |
+| <img src="../images/screen_tool_pan.png" width="22px"/> | 移動 | H | ドラッグして表示する範囲を動かします。ほかのツールでも、Space キーを押しながらドラッグすると動かせます。 |
+| <img src="../images/screen_tool_zoom.png" width="22px"/> | ズーム | Z | クリックで拡大、Alt キー（macOS では Option キー）を押しながらクリックで縮小します。 |
+| <img src="../images/screen_tool_rect.png" width="22px"/> | 矩形 | | 四角形を作成します。 |
+| <img src="../images/screen_tool_circle.png" width="22px"/> | 楕円 | | 円・楕円を作成します。 |
+| <img src="../images/screen_tool_line.png" width="22px"/> | 直線 | | 直線を作成します。 |
+| <img src="../images/screen_tool_polygon.png" width="22px"/> | 多角形 | | 多角形を作成します。 |
+| <img src="../images/screen_tool_text.png" width="22px"/> | <nobr>テキスト</nobr> | | 文字を作成します。 |
+| <img src="../images/screen_tool_barcode.png" width="22px"/> | <nobr>バーコード</nobr> | | バーコードを作成します。 |
+| <img src="../images/screen_tool_qr.png" width="22px"/> | QR | | QR コードなどの 2 次元コードを作成します。 |
+| <img src="../images/screen_tool_image.png" width="22px"/> | 画像 | | 画像ファイルを読み込んで配置します。 |
 
 ### キャンバス
 

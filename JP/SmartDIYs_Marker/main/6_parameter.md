@@ -9,7 +9,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/parameter_layers.png" width="240px"/>
+<img src="../images/parameter_layers.png" width="240px"/>
 
 画面右上の「レイヤー管理」で、レイヤーを管理します。<br>
 レイヤーには色が付いており、キャンバスのオブジェクトもその色で表示されます。
@@ -23,7 +23,7 @@
 
 <div class="subentry">オブジェクトのレイヤーの変更</div>
 
-<img src="./images/parameter_marking_panel.png" width="245px"/>
+<img src="../images/parameter_marking_panel.png" width="245px"/>
 
 オブジェクトを選択し、「加工」欄の「レイヤー」で選択します。オブジェクトリストの名前の左の色の四角をクリックしても変更できます。<br>
 新しく作成したオブジェクトは、「レイヤー管理」で選択しているレイヤーに入ります。
@@ -35,7 +35,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/parameter_panel.png" width="240px"/>
+<img src="../images/parameter_panel.png" width="240px"/>
 
 「レイヤー管理」で選択したレイヤーのパラメータを、「パラメータ」の「マニュアル」タブで設定します。
 
@@ -117,7 +117,7 @@
 2. 塗り方はレイヤーごとに設定します。「パラメータ」の「線間隔」と「種類」で設定します。
 3. そのほかの項目は、「詳細設定...」をクリックして設定します。
 
-<img src="./images/parameter_hatch_dialog.png" width="480px"/>
+<img src="../images/parameter_hatch_dialog.png" width="480px"/>
 
 | 項目 | 内容 |
 |-----|-----|
@@ -157,7 +157,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/parameter_image_panel.png" width="230px"/>
+<img src="../images/parameter_image_panel.png" width="230px"/>
 
 画像を選択すると、「画像」欄が表示されます。
 
@@ -198,7 +198,7 @@
 
 レーザー出力や速度などを少しずつ変えたマスを並べて加工し、素材に適した値を探します。
 
-<img src="./images/parameter_test_dialog.png" width="560px"/>
+<img src="../images/parameter_test_dialog.png" width="560px"/>
 
 1. メニューの「ツール」>「パラメータテスト...」を選択します。
 2. 「軸」の「横 (列)」と「縦 (行)」で、変える項目を選択し、「最小」「最大」「個数」を設定します。

@@ -8,4 +8,4 @@
 
 # SmartDIYs Marker の build.py が作るもの
 JP/SmartDIYs_Marker/.venv/
-JP/SmartDIYs_Marker/README.html
+JP/SmartDIYs_Marker/*/README.html

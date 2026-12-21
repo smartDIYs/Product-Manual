@@ -7,7 +7,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/external_ports.png" width="330px"/>
+<img src="../images/external_ports.png" width="330px"/>
 
 メニューの「設定」>「機械設定...」で加工機を選択し、「ポート」タブで設定します。設定は加工機ごとです。<br>
 使用する入力に、つないだ端子の番号を選択します。使用しない入力は「なし」にします。端子の番号は、加工機の取扱説明書でご確認ください。
@@ -43,7 +43,7 @@ TCP（LAN）またはシリアルポートで、外部のソフトウェアや P
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/external_remote.png" width="380px"/>
+<img src="../images/external_remote.png" width="380px"/>
 
 1. メニューの「ツール」>「外部通信...」を選択します。
 2. 「通信方法」で「TCP」または「シリアルポート」を選択します。
@@ -141,6 +141,17 @@ TCP のポート番号の初期値は 5020 です。ほかの PC から接続す
 | `markFinished` | 加工が終わったときに送ります。成功なら加工時間、失敗なら理由（`reason`）が付きます。 |
 
 `mark` が成功したときは、加工が成功しても失敗しても、`markFinished` が必ず 1 回届きます。
+
+加工が失敗したときの `reason` は次のとおりです。
+
+| `reason` | 意味 |
+|-----|-----|
+| `stopped` | 停止しました（`stop`・画面の「停止」・Esc キー）。 |
+| `doorOpen` | 加工中にドアが開きました。 |
+| `disconnected` | USB ケーブルが抜けたか、加工機の電源が切れました。 |
+| `deviceError` | 加工機との通信に失敗しました。 |
+
+`mark` を受け付けた後に加工を開始できなかった場合は、`markStarted` が届かずに `markFinished` が届き、`reason` には開始できなかった理由のエラーコード（`doorOpen`・`laserNotReady` など）が入ります。`reason` は今後増えることがあります。知らない値は失敗として扱ってください。
 
 <div class="annotation">
 

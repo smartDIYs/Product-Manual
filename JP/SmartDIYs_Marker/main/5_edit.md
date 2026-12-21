@@ -100,7 +100,7 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_text_panel.png" width="240px"/>
+<img src="../images/edit_text_panel.png" width="240px"/>
 
 1. 左のツールで「テキスト」を選択し、キャンバスをクリックします。
 2. 「テキスト」欄に文字を入力します。<br>Enter キーで改行します。入力を終えるときは、Esc キーまたは Ctrl+Enter キーを押します。
@@ -156,7 +156,7 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_arc_text.png" width="200px"/>
+<img src="../images/edit_arc_text.png" width="200px"/>
 
 「円弧テキスト」をオンにすると、文字を円に沿って配置します。
 
@@ -185,7 +185,7 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_barcode_panel.png" width="240px"/>
+<img src="../images/edit_barcode_panel.png" width="240px"/>
 
 1. 左のツールで「バーコード」または「QR」を選択し、キャンバスをクリックします。
 2. 「テキスト」欄に、コードにする内容を入力します。
@@ -250,7 +250,7 @@ Shift キーを押しながら操作すると、選択に追加する・縦横�
 
 <div class="subentry">「変形」欄</div>
 
-<img src="./images/edit_transform.png" width="260px"/>
+<img src="../images/edit_transform.png" width="260px"/>
 
 「X」「Y」「W」「H」「回転」で、位置・大きさ・角度を数値で設定します。左の 9 つの点で、X・Y が表す位置（左上・中心など）と、拡大縮小・回転の基準を選択します。<br>
 W と H の右のボタンがオンのときは、縦横比を保ちます。
@@ -316,7 +316,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_array_dialog.png" width="230px"/>
+<img src="../images/edit_array_dialog.png" width="230px"/>
 
 同じオブジェクトを、縦横に並べて配置します。
 

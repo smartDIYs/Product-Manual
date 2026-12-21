@@ -2,7 +2,7 @@
 
 この章では、加工機との接続、赤色ガイドでの位置の確認、加工の開始と停止、加工回数と推定時間を説明します。
 
-<img src="./images/quickstart_mark_buttons.png" width="540px"/>
+<img src="../images/quickstart_mark_buttons.png" width="540px"/>
 
 加工の操作は、画面上部の帯のボタンか、メニューの「レーザー」から行います。
 
@@ -113,7 +113,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/mark_count_dialog.png" width="245px"/>
+<img src="../images/mark_count_dialog.png" width="245px"/>
 
 画面上部の「加工回数」は、最後まで加工した回数です。アプリケーションを終了しても残ります。
 

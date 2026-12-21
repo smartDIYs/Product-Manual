@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """マニュアルの PDF を 1 回で作る。つなぐ → PDF → ページ番号を拾う → 目次を直して作り直す。
 
-    python3 build.py          # このフォルダで実行 (準備は HowTo.md)
-    python3 build.py --html   # HTML まで (PDF を作らない。ブラウザで見た目を確かめる用)
+    python3 build.py main          # 本書 (main/)。準備は HowTo.md
+    python3 build.py remote        # 別冊 (remote/)
+    python3 build.py main --html   # HTML まで (PDF を作らない。ブラウザで見た目を確かめる用)
+
+冊子ごとのフォルダ (main/ ・remote/) に章の .md と __indexes.json を置き、README.md / README.pdf /
+page_numbers.json もそこに作る。スクリプト・見た目 (.crossnote)・画像 (images/) は 2 冊で共有する。
 
 Markdown Preview Enhanced (MPE) の代わりに、Chrome (無ければ Edge) を画面なしで動かして
 README.pdf を作る。見た目は MPE と同じ .crossnote/style.less を読む。
@@ -28,10 +32,13 @@ except ImportError:
     sys.exit("markdown-it-py / pypdf がありません。HowTo.md の「準備」をご確認ください")
 
 ROOT = Path(__file__).resolve().parent
-README_MD = ROOT / "README.md"
-README_HTML = ROOT / "README.html"
-README_PDF = ROOT / "README.pdf"
-PAGE_NUMBERS = ROOT / "page_numbers.json"
+# 冊子のフォルダ。main() が引数で決める
+BOOK = README_MD = README_HTML = README_PDF = PAGE_NUMBERS = None
+# HTML の <title>
+TITLES = {
+    "main": "SmartDIYs Marker 操作マニュアル",
+    "remote": "SmartDIYs Marker 外部通信コマンド",
+}
 STYLE_LESS = ROOT / ".crossnote" / "style.less"
 
 BROWSERS = [
@@ -104,7 +111,7 @@ def render_html():
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>SmartDIYs Marker 操作マニュアル</title>
+<title>{TITLES.get(BOOK.name, "SmartDIYs Marker")}</title>
 <style>
 {style_css()}
 {PRINT_CSS}
@@ -160,7 +167,8 @@ def fetch_pages():
 
 
 def run(script):
-    result = subprocess.run([sys.executable, script], cwd=ROOT, capture_output=True, text=True)
+    # merge.py は今いるフォルダの __indexes.json を読み、README.md を書く。冊子のフォルダで動かす
+    result = subprocess.run([sys.executable, str(ROOT / script)], cwd=BOOK, capture_output=True, text=True)
     if result.returncode != 0:
         sys.exit(f"{script} が失敗しました:\n{result.stdout}{result.stderr}")
     return result.stdout
@@ -177,14 +185,22 @@ def build_once(browser, html_only):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("book", help="作る冊子のフォルダ (main / remote)")
     parser.add_argument("--html", action="store_true", help="HTML まで作る (PDF は作らない)")
     args = parser.parse_args()
+
+    global BOOK, README_MD, README_HTML, README_PDF, PAGE_NUMBERS
+    BOOK = (ROOT / args.book).resolve()
+    if not (BOOK / "__indexes.json").exists():
+        sys.exit(f"{BOOK} に __indexes.json がありません")
+    README_MD, README_HTML, README_PDF = BOOK / "README.md", BOOK / "README.html", BOOK / "README.pdf"
+    PAGE_NUMBERS = BOOK / "page_numbers.json"
 
     browser = None if args.html else find_browser()
     print("1 回目を作ります")
     build_once(browser, args.html)
     if args.html:
-        print(f"できました: {README_HTML.name}")
+        print(f"できました: {README_HTML.relative_to(ROOT)}")
         return
 
     before = PAGE_NUMBERS.read_text(encoding="utf-8") if PAGE_NUMBERS.exists() else ""
@@ -196,7 +212,7 @@ def main():
         missing = build_once(browser, False)
     for line in missing:
         print(f"  ページが見つからない見出し: {line.replace(' page data not found.', '')}")
-    print(f"できました: {README_PDF.name}")
+    print(f"できました: {README_PDF.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

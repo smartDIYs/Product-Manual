@@ -7,7 +7,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/option_rotary_unit.png" width="260px"/>
+<img src="../images/option_rotary_unit.png" width="260px"/>
 
 メニューの「設定」>「機械設定...」の左下の「+」>「回転軸」から製品を選択して登録します。登録した回転軸は、すべての加工機で共通です。使用するときは、画面上部の加工機名をクリックし、「拡張軸」で登録した回転軸を選択します。
 
@@ -22,7 +22,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/option_rotary_dialog.png" width="320px"/>
+<img src="../images/option_rotary_dialog.png" width="320px"/>
 
 メニューの「設定」>「回転軸...」、または画面上部の加工機名の右にある回転軸の名前をクリックすると、「回転軸」画面が開きます。
 

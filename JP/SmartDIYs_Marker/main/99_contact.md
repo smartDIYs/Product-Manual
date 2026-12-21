@@ -10,5 +10,5 @@
 <span style="color:#003649; font-weight:bold">本製品の最新マニュアルおよびサポート情報は、下記ページに随時掲載しています。あわせてご参照ください。</span>
 
 https://www.smartdiys.com/support/product/lm100p/
-<img src="./images/support_url_qrcode.png" style="margin-top:10px" width="140px"/>
+<img src="../images/support_url_qrcode.png" style="margin-top:10px" width="140px"/>
 -->

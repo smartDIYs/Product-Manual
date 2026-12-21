@@ -5,7 +5,7 @@
 
 **完成例**
 
-<img src="./images/quickstart_done.png" width="600px"/>
+<img src="../images/quickstart_done.png" width="600px"/>
 
 <div class="danger">
 レーザー光は目や皮膚に重大な損傷を与えるおそれがあります。加工中は加工機の扉を閉め、レーザーに適合した保護メガネを着用してください。<br>
@@ -21,7 +21,7 @@
 加工機の電源を入れ、USB ケーブルでパソコンと接続します。<br>
 SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
-<img src="./images/quickstart_connection.png" width="300px"/>
+<img src="../images/quickstart_connection.png" width="300px"/>
 
 接続の状態は、画面左上の色の帯と、加工機名の下の表示で確認できます。緑の帯と「接続済み」が表示されていれば、加工できる状態です。
 
@@ -47,7 +47,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
 <div class="img-float-left">
 
-<img src="./images/quickstart_text_panel.png" width="230px" />
+<img src="../images/quickstart_text_panel.png" width="230px" />
 
 **テキストの作成**<br>
 ツールから「テキスト」を選択し、矩形の中をクリックします。<br>
@@ -72,7 +72,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 **中央揃え**<br>
 ツールバーの「左右中央揃え」と「上下中央揃え」をクリックします。テキストが矩形の中央に配置されます。
 
-<img src="./images/quickstart_align_buttons.png" width="340px"/>
+<img src="../images/quickstart_align_buttons.png" width="340px"/>
 
 **加工エリアの中央への移動**<br>
 ツールバーの「加工エリアの中央へ移動」をクリックします。2 つのオブジェクトが、位置関係を保ったまま加工エリアの中央に移動します。
@@ -96,7 +96,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
 <div class="img-float-left">
 
-<img src="./images/quickstart_parameter.png" width="220px" />
+<img src="../images/quickstart_parameter.png" width="220px" />
 
 | 項目 | 説明 |
 |:---:|-----|
@@ -123,7 +123,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
 レーザーを照射する前に、赤色ガイド（赤い光）で刻印する位置を確認します。
 
-<img src="./images/quickstart_mark_buttons.png" width="540px"/>
+<img src="../images/quickstart_mark_buttons.png" width="540px"/>
 
 1. 加工する素材を加工機に置き、加工機の製品マニュアルに従って焦点の高さを合わせます。
 1. 画面右上の「範囲確認」（F1 キー）をクリックします。赤色ガイドが、刻印する範囲を囲む四角をなぞります。

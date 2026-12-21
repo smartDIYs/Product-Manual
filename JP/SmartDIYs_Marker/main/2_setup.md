@@ -73,7 +73,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_product.png" width="340px"/>
+<img src="../images/setup_wizard_product.png" width="340px"/>
 
 **1. 製品**<br>
 登録する加工機の製品を選択し、「次へ」をクリックします。
@@ -82,7 +82,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_lens.png" width="340px"/>
+<img src="../images/setup_wizard_lens.png" width="340px"/>
 
 **2. レンズ**<br>
 加工機に装着しているレンズを選択し、「次へ」をクリックします。<br>選択できるレンズは製品によって異なります。レンズは後から追加できます。
@@ -91,7 +91,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_cor.png" width="340px"/>
+<img src="../images/setup_wizard_cor.png" width="340px"/>
 
 **3. 補正ファイル**<br>
 「選ぶ...」をクリックし、加工機に付属の補正ファイル（.cor）を選択して、「次へ」をクリックします。<br>補正ファイルは後から設定することもできます。
@@ -100,7 +100,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_name.png" width="340px"/>
+<img src="../images/setup_wizard_name.png" width="340px"/>
 
 **4. 名前**<br>
 メイン画面に表示する名前を入力し、「完了」をクリックします。<br>入力しない場合は、製品名が表示されます。

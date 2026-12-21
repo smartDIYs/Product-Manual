@@ -18,7 +18,7 @@
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/appendix_correction_pattern.png" width="360px"/>
+<img src="../images/appendix_correction_pattern.png" width="360px"/>
 
 1. 厚紙など平らな紙を置き、焦点の高さに合わせます。
 2. 「グリッドサイズ」「測定方法」「測定点」と、刻印の出力・速度などを設定します。
@@ -37,7 +37,7 @@
 
 <div class="subentry">3. 測定値の入力</div>
 
-<img src="./images/appendix_correction_measure.png" width="430px"/>
+<img src="../images/appendix_correction_measure.png" width="430px"/>
 
 刻印した紙を、□ が左上、◇ が右下になるように置きます。
 

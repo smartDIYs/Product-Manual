@@ -16,7 +16,7 @@ puppeteer:
 
 <div style="height:100px"></div>
 <div align="center">
-<img src="images/quickstart_done.png" width=520px />
+<img src="../images/quickstart_done.png" width=520px />
 </div>
 <div style="height:100px"></div>
 
@@ -31,7 +31,7 @@ puppeteer:
 <div style="height:10px"></div>
 
 <div align="center">
-<img src="./images/_smartdiys_logo.svg" width=20%>
+<img src="../images/_smartdiys_logo.svg" width=20%>
 </div>
 
 
@@ -579,7 +579,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_product.png" width="340px"/>
+<img src="../images/setup_wizard_product.png" width="340px"/>
 
 **1. 製品**<br>
 登録する加工機の製品を選択し、「次へ」をクリックします。
@@ -588,7 +588,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_lens.png" width="340px"/>
+<img src="../images/setup_wizard_lens.png" width="340px"/>
 
 **2. レンズ**<br>
 加工機に装着しているレンズを選択し、「次へ」をクリックします。<br>選択できるレンズは製品によって異なります。レンズは後から追加できます。
@@ -597,7 +597,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_cor.png" width="340px"/>
+<img src="../images/setup_wizard_cor.png" width="340px"/>
 
 **3. 補正ファイル**<br>
 「選ぶ...」をクリックし、加工機に付属の補正ファイル（.cor）を選択して、「次へ」をクリックします。<br>補正ファイルは後から設定することもできます。
@@ -606,7 +606,7 @@ SmartDIYs Marker で加工するには、使用する加工機を登録します
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/setup_wizard_name.png" width="340px"/>
+<img src="../images/setup_wizard_name.png" width="340px"/>
 
 **4. 名前**<br>
 メイン画面に表示する名前を入力し、「完了」をクリックします。<br>入力しない場合は、製品名が表示されます。
@@ -683,7 +683,7 @@ SmartDIYs Marker をアンインストールした場合も、接続している
 
 ## 3.1 メイン画面
 
-<img src="./images/screen_main.png" width="100%"/>
+<img src="../images/screen_main.png" width="100%"/>
 
 <div style="font-size:0.9em">
 
@@ -720,7 +720,7 @@ SmartDIYs Marker をアンインストールした場合も、接続している
 
 ### 3.1.1 加工機と加工ボタン
 
-<img src="./images/quickstart_connection.png" width="300px"/>
+<img src="../images/quickstart_connection.png" width="300px"/>
 
 **加工機**<br>
 1 行目に加工機名・レンズ・拡張軸、2 行目に接続の状態を表示します。左端の色の帯でも接続の状態がわかります。
@@ -731,7 +731,7 @@ SmartDIYs Marker をアンインストールした場合も、接続している
 「加工回数」をクリックすると、回数の変更と、加工回数の上限を設定できます。上限に達すると加工を開始できません。<br>
 「推定時間」は、データを編集するたびに計算し直します。実際にかかった時間は、加工の後にステータスバーに表示されます。
 
-<img src="./images/quickstart_mark_buttons.png" width="420px"/>
+<img src="../images/quickstart_mark_buttons.png" width="420px"/>
 
 | ボタン | キー | 内容 |
 |-----|:---:|-----|
@@ -751,7 +751,7 @@ SmartDIYs Marker をアンインストールした場合も、接続している
 
 ### 3.1.2 ツールバー
 
-<img src="./images/screen_toolbar.png" width="100%"/>
+<img src="../images/screen_toolbar.png" width="100%"/>
 
 左から順に、次の操作を行います。
 
@@ -770,17 +770,17 @@ SmartDIYs Marker をアンインストールした場合も、接続している
 
 | | ツール | <nobr>キー</nobr> | 内容 |
 |:---:|-----|:---:|-----|
-| <img src="./images/screen_tool_select.png" width="22px"/> | 選択 | V | オブジェクトを選択・移動・拡大縮小・回転します。 |
-| <img src="./images/screen_tool_pan.png" width="22px"/> | 移動 | H | ドラッグして表示する範囲を動かします。ほかのツールでも、Space キーを押しながらドラッグすると動かせます。 |
-| <img src="./images/screen_tool_zoom.png" width="22px"/> | ズーム | Z | クリックで拡大、Alt キー（macOS では Option キー）を押しながらクリックで縮小します。 |
-| <img src="./images/screen_tool_rect.png" width="22px"/> | 矩形 | | 四角形を作成します。 |
-| <img src="./images/screen_tool_circle.png" width="22px"/> | 楕円 | | 円・楕円を作成します。 |
-| <img src="./images/screen_tool_line.png" width="22px"/> | 直線 | | 直線を作成します。 |
-| <img src="./images/screen_tool_polygon.png" width="22px"/> | 多角形 | | 多角形を作成します。 |
-| <img src="./images/screen_tool_text.png" width="22px"/> | <nobr>テキスト</nobr> | | 文字を作成します。 |
-| <img src="./images/screen_tool_barcode.png" width="22px"/> | <nobr>バーコード</nobr> | | バーコードを作成します。 |
-| <img src="./images/screen_tool_qr.png" width="22px"/> | QR | | QR コードなどの 2 次元コードを作成します。 |
-| <img src="./images/screen_tool_image.png" width="22px"/> | 画像 | | 画像ファイルを読み込んで配置します。 |
+| <img src="../images/screen_tool_select.png" width="22px"/> | 選択 | V | オブジェクトを選択・移動・拡大縮小・回転します。 |
+| <img src="../images/screen_tool_pan.png" width="22px"/> | 移動 | H | ドラッグして表示する範囲を動かします。ほかのツールでも、Space キーを押しながらドラッグすると動かせます。 |
+| <img src="../images/screen_tool_zoom.png" width="22px"/> | ズーム | Z | クリックで拡大、Alt キー（macOS では Option キー）を押しながらクリックで縮小します。 |
+| <img src="../images/screen_tool_rect.png" width="22px"/> | 矩形 | | 四角形を作成します。 |
+| <img src="../images/screen_tool_circle.png" width="22px"/> | 楕円 | | 円・楕円を作成します。 |
+| <img src="../images/screen_tool_line.png" width="22px"/> | 直線 | | 直線を作成します。 |
+| <img src="../images/screen_tool_polygon.png" width="22px"/> | 多角形 | | 多角形を作成します。 |
+| <img src="../images/screen_tool_text.png" width="22px"/> | <nobr>テキスト</nobr> | | 文字を作成します。 |
+| <img src="../images/screen_tool_barcode.png" width="22px"/> | <nobr>バーコード</nobr> | | バーコードを作成します。 |
+| <img src="../images/screen_tool_qr.png" width="22px"/> | QR | | QR コードなどの 2 次元コードを作成します。 |
+| <img src="../images/screen_tool_image.png" width="22px"/> | 画像 | | 画像ファイルを読み込んで配置します。 |
 
 ### 3.1.4 キャンバス
 
@@ -822,7 +822,7 @@ macOS では、Ctrl キーの代わりに ⌘ キーを使います。
 
 **完成例**
 
-<img src="./images/quickstart_done.png" width="600px"/>
+<img src="../images/quickstart_done.png" width="600px"/>
 
 <div class="danger">
 レーザー光は目や皮膚に重大な損傷を与えるおそれがあります。加工中は加工機の扉を閉め、レーザーに適合した保護メガネを着用してください。<br>
@@ -838,7 +838,7 @@ macOS では、Ctrl キーの代わりに ⌘ キーを使います。
 加工機の電源を入れ、USB ケーブルでパソコンと接続します。<br>
 SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
-<img src="./images/quickstart_connection.png" width="300px"/>
+<img src="../images/quickstart_connection.png" width="300px"/>
 
 接続の状態は、画面左上の色の帯と、加工機名の下の表示で確認できます。緑の帯と「接続済み」が表示されていれば、加工できる状態です。
 
@@ -864,7 +864,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
 <div class="img-float-left">
 
-<img src="./images/quickstart_text_panel.png" width="230px" />
+<img src="../images/quickstart_text_panel.png" width="230px" />
 
 **テキストの作成**<br>
 ツールから「テキスト」を選択し、矩形の中をクリックします。<br>
@@ -889,7 +889,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 **中央揃え**<br>
 ツールバーの「左右中央揃え」と「上下中央揃え」をクリックします。テキストが矩形の中央に配置されます。
 
-<img src="./images/quickstart_align_buttons.png" width="340px"/>
+<img src="../images/quickstart_align_buttons.png" width="340px"/>
 
 **加工エリアの中央への移動**<br>
 ツールバーの「加工エリアの中央へ移動」をクリックします。2 つのオブジェクトが、位置関係を保ったまま加工エリアの中央に移動します。
@@ -913,7 +913,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
 <div class="img-float-left">
 
-<img src="./images/quickstart_parameter.png" width="220px" />
+<img src="../images/quickstart_parameter.png" width="220px" />
 
 | 項目 | 説明 |
 |:---:|-----|
@@ -940,7 +940,7 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 
 レーザーを照射する前に、赤色ガイド（赤い光）で刻印する位置を確認します。
 
-<img src="./images/quickstart_mark_buttons.png" width="540px"/>
+<img src="../images/quickstart_mark_buttons.png" width="540px"/>
 
 1. 加工する素材を加工機に置き、加工機の製品マニュアルに従って焦点の高さを合わせます。
 1. 画面右上の「範囲確認」（F1 キー）をクリックします。赤色ガイドが、刻印する範囲を囲む四角をなぞります。
@@ -1067,7 +1067,7 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_text_panel.png" width="240px"/>
+<img src="../images/edit_text_panel.png" width="240px"/>
 
 1. 左のツールで「テキスト」を選択し、キャンバスをクリックします。
 2. 「テキスト」欄に文字を入力します。<br>Enter キーで改行します。入力を終えるときは、Esc キーまたは Ctrl+Enter キーを押します。
@@ -1123,7 +1123,7 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_arc_text.png" width="200px"/>
+<img src="../images/edit_arc_text.png" width="200px"/>
 
 「円弧テキスト」をオンにすると、文字を円に沿って配置します。
 
@@ -1152,7 +1152,7 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_barcode_panel.png" width="240px"/>
+<img src="../images/edit_barcode_panel.png" width="240px"/>
 
 1. 左のツールで「バーコード」または「QR」を選択し、キャンバスをクリックします。
 2. 「テキスト」欄に、コードにする内容を入力します。
@@ -1217,7 +1217,7 @@ Shift キーを押しながら操作すると、選択に追加する・縦横�
 
 <div class="subentry">「変形」欄</div>
 
-<img src="./images/edit_transform.png" width="260px"/>
+<img src="../images/edit_transform.png" width="260px"/>
 
 「X」「Y」「W」「H」「回転」で、位置・大きさ・角度を数値で設定します。左の 9 つの点で、X・Y が表す位置（左上・中心など）と、拡大縮小・回転の基準を選択します。<br>
 W と H の右のボタンがオンのときは、縦横比を保ちます。
@@ -1283,7 +1283,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/edit_array_dialog.png" width="230px"/>
+<img src="../images/edit_array_dialog.png" width="230px"/>
 
 同じオブジェクトを、縦横に並べて配置します。
 
@@ -1320,7 +1320,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/parameter_layers.png" width="240px"/>
+<img src="../images/parameter_layers.png" width="240px"/>
 
 画面右上の「レイヤー管理」で、レイヤーを管理します。<br>
 レイヤーには色が付いており、キャンバスのオブジェクトもその色で表示されます。
@@ -1334,7 +1334,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="subentry">オブジェクトのレイヤーの変更</div>
 
-<img src="./images/parameter_marking_panel.png" width="245px"/>
+<img src="../images/parameter_marking_panel.png" width="245px"/>
 
 オブジェクトを選択し、「加工」欄の「レイヤー」で選択します。オブジェクトリストの名前の左の色の四角をクリックしても変更できます。<br>
 新しく作成したオブジェクトは、「レイヤー管理」で選択しているレイヤーに入ります。
@@ -1346,7 +1346,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/parameter_panel.png" width="240px"/>
+<img src="../images/parameter_panel.png" width="240px"/>
 
 「レイヤー管理」で選択したレイヤーのパラメータを、「パラメータ」の「マニュアル」タブで設定します。
 
@@ -1428,7 +1428,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 2. 塗り方はレイヤーごとに設定します。「パラメータ」の「線間隔」と「種類」で設定します。
 3. そのほかの項目は、「詳細設定...」をクリックして設定します。
 
-<img src="./images/parameter_hatch_dialog.png" width="480px"/>
+<img src="../images/parameter_hatch_dialog.png" width="480px"/>
 
 | 項目 | 内容 |
 |-----|-----|
@@ -1468,7 +1468,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/parameter_image_panel.png" width="230px"/>
+<img src="../images/parameter_image_panel.png" width="230px"/>
 
 画像を選択すると、「画像」欄が表示されます。
 
@@ -1509,7 +1509,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 レーザー出力や速度などを少しずつ変えたマスを並べて加工し、素材に適した値を探します。
 
-<img src="./images/parameter_test_dialog.png" width="560px"/>
+<img src="../images/parameter_test_dialog.png" width="560px"/>
 
 1. メニューの「ツール」>「パラメータテスト...」を選択します。
 2. 「軸」の「横 (列)」と「縦 (行)」で、変える項目を選択し、「最小」「最大」「個数」を設定します。
@@ -1546,7 +1546,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/variable_text_panel.png" width="230px"/>
+<img src="../images/variable_text_panel.png" width="230px"/>
 
 テキストの中では、変数を `{名前}` の形で記述します。例えば `No.{serial}` は、刻印するときに `No.0012` のように置き換わります。
 
@@ -1569,7 +1569,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/variable_counter.png" width="330px"/>
+<img src="../images/variable_counter.png" width="330px"/>
 
 メニューの「編集」>「変数...」、または「テキスト」欄の「変数を編集...」で開きます。<br>
 「変数を編集...」で開くと、カーソル位置の変数が選択された状態で開きます。
@@ -1609,7 +1609,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 ## 7.4 日付と時刻
 
-<img src="./images/variable_datetime.png" width="450px"/>
+<img src="../images/variable_datetime.png" width="450px"/>
 
 加工したときの日付・時刻を刻印します。
 
@@ -1657,7 +1657,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 ### 7.4.1 コード表
 
-<img src="./images/variable_date_codes.png" width="500px"/>
+<img src="../images/variable_date_codes.png" width="500px"/>
 
 年・月・日・時を、数字の代わりに指定したコード（1 月 → A など）で出力します。ロット番号などに使います。
 
@@ -1701,7 +1701,7 @@ W と H の右のボタンがオンのときは、縦横比を保ちます。
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/variable_table.png" width="330px"/>
+<img src="../images/variable_table.png" width="330px"/>
 
 CSV / Excel では、使う列を `{名前.見出し}` または `{名前.列番号}` で指定します。例: `{meibo.氏名}`、`{meibo.2}`<br>
 `{名前}` とだけ記述すると、行全体（区切りの文字でつながったまま）が入ります。
@@ -1753,7 +1753,7 @@ Excel のブックは .xlsx 形式だけ読み込めます。古い形式（.xls
 
 この章では、加工機との接続、赤色ガイドでの位置の確認、加工の開始と停止、加工回数と推定時間を説明します。
 
-<img src="./images/quickstart_mark_buttons.png" width="540px"/>
+<img src="../images/quickstart_mark_buttons.png" width="540px"/>
 
 加工の操作は、画面上部の帯のボタンか、メニューの「レーザー」から行います。
 
@@ -1864,7 +1864,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/mark_count_dialog.png" width="245px"/>
+<img src="../images/mark_count_dialog.png" width="245px"/>
 
 画面上部の「加工回数」は、最後まで加工した回数です。アプリケーションを終了しても残ります。
 
@@ -1894,7 +1894,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 ## 9.1 機械設定
 
-<img src="./images/setting_machine_basic.png" width="520px"/>
+<img src="../images/setting_machine_basic.png" width="520px"/>
 
 メニューの「設定」>「機械設定...」で開きます。左の一覧で加工機や拡張軸を選択し、右の欄で値を変更します。機械設定で選択しても、使用する加工機は切り替わりません。「OK」をクリックすると保存されます。
 
@@ -1923,7 +1923,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 ### 9.1.2 レンズ
 
-<img src="./images/setting_machine_lens.png" width="450px"/>
+<img src="../images/setting_machine_lens.png" width="450px"/>
 
 加工機に取り付けるレンズを登録します。レンズごとに、補正ファイルと赤色ガイドの補正を設定します。上の一覧の「+」でレンズを追加し、「−」で削除します。
 
@@ -1945,7 +1945,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 ### 9.1.3 出力マップ
 
-<img src="./images/setting_machine_powermap.png" width="400px"/>
+<img src="../images/setting_machine_powermap.png" width="400px"/>
 
 レイヤーで設定した出力（設定出力）を、加工機に送る出力（補正出力）に変換します。レーザーの個体差で、低い出力での刻印の濃さが合わない場合などに調整します。
 
@@ -1967,7 +1967,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 <div class="subentry">一般</div>
 
-<img src="./images/setting_user_general.png" width="420px"/>
+<img src="../images/setting_user_general.png" width="420px"/>
 
 | 項目 | 内容 |
 |-----|-----|
@@ -1977,7 +1977,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 <div class="subentry">表示</div>
 
-<img src="./images/setting_user_display.png" width="420px"/>
+<img src="../images/setting_user_display.png" width="420px"/>
 
 | 項目 | 内容 |
 |-----|-----|
@@ -2022,7 +2022,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/option_rotary_unit.png" width="260px"/>
+<img src="../images/option_rotary_unit.png" width="260px"/>
 
 メニューの「設定」>「機械設定...」の左下の「+」>「回転軸」から製品を選択して登録します。登録した回転軸は、すべての加工機で共通です。使用するときは、画面上部の加工機名をクリックし、「拡張軸」で登録した回転軸を選択します。
 
@@ -2037,7 +2037,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/option_rotary_dialog.png" width="320px"/>
+<img src="../images/option_rotary_dialog.png" width="320px"/>
 
 メニューの「設定」>「回転軸...」、または画面上部の加工機名の右にある回転軸の名前をクリックすると、「回転軸」画面が開きます。
 
@@ -2077,7 +2077,7 @@ SmartDIYs Marker を起動すると、使用する加工機と自動的に接続
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/external_ports.png" width="330px"/>
+<img src="../images/external_ports.png" width="330px"/>
 
 メニューの「設定」>「機械設定...」で加工機を選択し、「ポート」タブで設定します。設定は加工機ごとです。<br>
 使用する入力に、つないだ端子の番号を選択します。使用しない入力は「なし」にします。端子の番号は、加工機の取扱説明書でご確認ください。
@@ -2113,7 +2113,7 @@ TCP（LAN）またはシリアルポートで、外部のソフトウェアや P
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/external_remote.png" width="380px"/>
+<img src="../images/external_remote.png" width="380px"/>
 
 1. メニューの「ツール」>「外部通信...」を選択します。
 2. 「通信方法」で「TCP」または「シリアルポート」を選択します。
@@ -2212,6 +2212,17 @@ TCP のポート番号の初期値は 5020 です。ほかの PC から接続す
 
 `mark` が成功したときは、加工が成功しても失敗しても、`markFinished` が必ず 1 回届きます。
 
+加工が失敗したときの `reason` は次のとおりです。
+
+| `reason` | 意味 |
+|-----|-----|
+| `stopped` | 停止しました（`stop`・画面の「停止」・Esc キー）。 |
+| `doorOpen` | 加工中にドアが開きました。 |
+| `disconnected` | USB ケーブルが抜けたか、加工機の電源が切れました。 |
+| `deviceError` | 加工機との通信に失敗しました。 |
+
+`mark` を受け付けた後に加工を開始できなかった場合は、`markStarted` が届かずに `markFinished` が届き、`reason` には開始できなかった理由のエラーコード（`doorOpen`・`laserNotReady` など）が入ります。`reason` は今後増えることがあります。知らない値は失敗として扱ってください。
+
 <div class="annotation">
 
 パラメータと返す値の詳しい内容は、別途ご案内する資料をご確認ください。
@@ -2282,7 +2293,7 @@ TCP のポート番号の初期値は 5020 です。ほかの PC から接続す
 
 <div class="img-float-left" style="page-break-inside:avoid">
 
-<img src="./images/appendix_correction_pattern.png" width="360px"/>
+<img src="../images/appendix_correction_pattern.png" width="360px"/>
 
 1. 厚紙など平らな紙を置き、焦点の高さに合わせます。
 2. 「グリッドサイズ」「測定方法」「測定点」と、刻印の出力・速度などを設定します。
@@ -2301,7 +2312,7 @@ TCP のポート番号の初期値は 5020 です。ほかの PC から接続す
 
 <div class="subentry">3. 測定値の入力</div>
 
-<img src="./images/appendix_correction_measure.png" width="430px"/>
+<img src="../images/appendix_correction_measure.png" width="430px"/>
 
 刻印した紙を、□ が左上、◇ が右下になるように置きます。
 
@@ -2450,5 +2461,5 @@ Illustrator で「PDF 互換ファイルを作成」をオンにして保存し�
 <span style="color:#003649; font-weight:bold">本製品の最新マニュアルおよびサポート情報は、下記ページに随時掲載しています。あわせてご参照ください。</span>
 
 https://www.smartdiys.com/support/product/lm100p/
-<img src="./images/support_url_qrcode.png" style="margin-top:10px" width="140px"/>
+<img src="../images/support_url_qrcode.png" style="margin-top:10px" width="140px"/>
 -->

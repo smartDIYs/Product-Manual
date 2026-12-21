@@ -3,6 +3,18 @@
 本マニュアルの作成に必要なソフトウェア等をまとめます。
 基本的にはVSCodeを使用して編集を行い、いくつかのプラグインやスクリプトにてPDFを作成します。
 
+## フォルダの構成
+
+冊子は 2 つあり、冊子ごとのフォルダに章の .md・`__indexes.json`・作られる `README.md` / `README.pdf` / `page_numbers.json` を置きます。
+
+| フォルダ | 冊子 |
+|-----|-----|
+| `main/` | 本書 (操作マニュアル) |
+| `remote/` | 別冊 (外部通信コマンド) |
+
+スクリプト (`build.py`・`merge.py`・`page_fetch.py`・`tools/`)・見た目 (`.crossnote/`)・画像 (`images/`)・決まり (`STYLE.md`・`CHECKLIST.md`) は 2 冊で共有し、この `JP/SmartDIYs_Marker` の直下に置きます。
+章の .md から画像は `../images/〜.png` で参照します。VSCode で開くのは `JP/SmartDIYs_Marker` です (MPE は開いたフォルダの `.crossnote` を読みます)。
+
 ## VSCodeプラグイン
 
 ### Markdown Preview Enhanced
@@ -19,7 +31,7 @@ mdファイルをPDFへ変換する方法として採用しています。VSコ�
 
 ## 1 回で PDF を作る (build.py)
 
-`build.py` を実行すると、下の手順 (つなぐ → PDF → ページ番号 → つなぎ直し → PDF) を 1 回で行い、`README.pdf` を作ります。
+`build.py` に冊子のフォルダを渡して実行すると、下の手順 (つなぐ → PDF → ページ番号 → つなぎ直し → PDF) を 1 回で行い、そのフォルダに `README.pdf` を作ります。
 MPE の代わりに Google Chrome (無ければ Microsoft Edge) を画面なしで動かして PDF にします。見た目は MPE と同じ `.crossnote/style.less` を使います。
 
 準備 (初回だけ):
@@ -34,7 +46,8 @@ PDF を作る:
 
 ```bash
 cd JP/SmartDIYs_Marker
-.venv/bin/python build.py
+.venv/bin/python build.py main      # 本書 → main/README.pdf
+.venv/bin/python build.py remote    # 別冊 → remote/README.pdf
 ```
 
 - 目次のページ番号は PDF のしおりから取り、変わっていたときだけもう一度作ります (`page_numbers.json` も更新されます)。
@@ -45,7 +58,7 @@ cd JP/SmartDIYs_Marker
 
 ## MPE で PDF を作る
 
-具体的な更新手順は下記のとおりです。
+具体的な更新手順は下記のとおりです。`merge.py` と `page_fetch.py` は、冊子のフォルダ (`main/` など) で実行します (例: `cd main && python ../merge.py`)。
 1. `python merge.py`を実行
 2. プラグインで`README.md`をPDFに変換
 3. `python page_fetch.py`を実行

@@ -11,7 +11,7 @@
 
 ## 機械設定
 
-<img src="./images/setting_machine_basic.png" width="520px"/>
+<img src="../images/setting_machine_basic.png" width="520px"/>
 
 メニューの「設定」>「機械設定...」で開きます。左の一覧で加工機や拡張軸を選択し、右の欄で値を変更します。機械設定で選択しても、使用する加工機は切り替わりません。「OK」をクリックすると保存されます。
 
@@ -40,7 +40,7 @@
 
 ### レンズ
 
-<img src="./images/setting_machine_lens.png" width="450px"/>
+<img src="../images/setting_machine_lens.png" width="450px"/>
 
 加工機に取り付けるレンズを登録します。レンズごとに、補正ファイルと赤色ガイドの補正を設定します。上の一覧の「+」でレンズを追加し、「−」で削除します。
 
@@ -62,7 +62,7 @@
 
 ### 出力マップ
 
-<img src="./images/setting_machine_powermap.png" width="400px"/>
+<img src="../images/setting_machine_powermap.png" width="400px"/>
 
 レイヤーで設定した出力（設定出力）を、加工機に送る出力（補正出力）に変換します。レーザーの個体差で、低い出力での刻印の濃さが合わない場合などに調整します。
 
@@ -84,7 +84,7 @@
 
 <div class="subentry">一般</div>
 
-<img src="./images/setting_user_general.png" width="420px"/>
+<img src="../images/setting_user_general.png" width="420px"/>
 
 | 項目 | 内容 |
 |-----|-----|
@@ -94,7 +94,7 @@
 
 <div class="subentry">表示</div>
 
-<img src="./images/setting_user_display.png" width="420px"/>
+<img src="../images/setting_user_display.png" width="420px"/>
 
 | 項目 | 内容 |
 |-----|-----|
