@@ -162,7 +162,8 @@ def create_toc(filepath):
 
         clean_pattern = r'[^\w\s-]'
         clean_header = re.sub(clean_pattern, '', normalized_title)
-        anchor = f"{number.replace('.','')}-{clean_header.replace(' ', '_')}"
+        # MPE が見出しに付けるアンカーと同じ形 (小文字・空白は -)
+        anchor = f"{number.replace('.','')}-{clean_header.lower().replace(' ', '-')}"
         new_text = f"{number} {normalized_title}"
 
         class_name = "toc-item"

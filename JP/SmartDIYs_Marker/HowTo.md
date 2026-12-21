@@ -17,9 +17,37 @@ mdファイルをPDFへ変換する方法として採用しています。VSコ�
 
 ページ番号は`page_numbers.json`に定義されており、目次の作成に使用されます。`page_fetch.py`を実行すると`README.md`の目次内容と`README.pdf`を内容を利用して目次ページ番号を取得します。
 
+## 1 回で PDF を作る (build.py)
+
+`build.py` を実行すると、下の手順 (つなぐ → PDF → ページ番号 → つなぎ直し → PDF) を 1 回で行い、`README.pdf` を作ります。
+MPE の代わりに Google Chrome (無ければ Microsoft Edge) を画面なしで動かして PDF にします。見た目は MPE と同じ `.crossnote/style.less` を使います。
+
+準備 (初回だけ):
+
+```bash
+cd JP/SmartDIYs_Marker
+python3 -m venv .venv
+.venv/bin/pip install pypdf markdown-it-py
+```
+
+PDF を作る:
+
+```bash
+cd JP/SmartDIYs_Marker
+.venv/bin/python build.py
+```
+
+- 目次のページ番号は PDF のしおりから取り、変わっていたときだけもう一度作ります (`page_numbers.json` も更新されます)。
+- 行き先の無いリンクがあると、名前を表示します。
+- `--html` を付けると `README.html` までで止まります (ブラウザで見た目を確かめる用)。
+- Chrome が別の場所にあるときは、環境変数 `CHROME` に実行ファイルのパスを入れます。
+- MPE とは Markdown を HTML にする部分が別なので、細かい見た目が MPE の PDF と少し違うことがあります。
+
+## MPE で PDF を作る
+
 具体的な更新手順は下記のとおりです。
 1. `python merge.py`を実行
 2. プラグインで`README.md`をPDFに変換
 3. `python page_fetch.py`を実行
 4. `python merge.py`を再実行
-2. プラグインで`README.md`をPDFに再変換
+5. プラグインで`README.md`をPDFに再変換
