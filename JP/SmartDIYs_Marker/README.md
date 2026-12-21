@@ -132,267 +132,267 @@ puppeteer:
 <a class="toc-item toc-section-item" href="#43-パラメータ設定">
 	<span>4.3 パラメータ設定</span>
 	<span class="dots"></span>
-	<span class="page-number">19</span>
+	<span class="page-number">18</span>
 </a>
 <a class="toc-item toc-section-item" href="#44-赤色ガイドでの位置合わせ">
 	<span>4.4 赤色ガイドでの位置合わせ</span>
 	<span class="dots"></span>
-	<span class="page-number">20</span>
+	<span class="page-number">19</span>
 </a>
 <a class="toc-item toc-section-item" href="#45-加工操作">
 	<span>4.5 加工操作</span>
 	<span class="dots"></span>
-	<span class="page-number">20</span>
+	<span class="page-number">19</span>
 </a>
 <a class="toc-item toc-section-item" href="#46-データ保存">
 	<span>4.6 データ保存</span>
 	<span class="dots"></span>
-	<span class="page-number">20</span>
+	<span class="page-number">19</span>
 </a>
 <a class="toc-item" href="#5-編集">
 	<span>5. 編集</span>
 	<span class="dots"></span>
-	<span class="page-number">21</span>
+	<span class="page-number">20</span>
 </a>
 <a class="toc-item toc-section-item" href="#51-ファイルの操作">
 	<span>5.1 ファイルの操作</span>
 	<span class="dots"></span>
-	<span class="page-number">21</span>
+	<span class="page-number">20</span>
 </a>
 <a class="toc-item toc-section-item" href="#52-インポート">
 	<span>5.2 インポート</span>
 	<span class="dots"></span>
-	<span class="page-number">21</span>
+	<span class="page-number">20</span>
 </a>
 <a class="toc-item toc-section-item" href="#53-図形の作成">
 	<span>5.3 図形の作成</span>
 	<span class="dots"></span>
-	<span class="page-number">23</span>
+	<span class="page-number">22</span>
 </a>
 <a class="toc-item toc-section-item" href="#54-テキスト">
 	<span>5.4 テキスト</span>
 	<span class="dots"></span>
-	<span class="page-number">23</span>
+	<span class="page-number">22</span>
 </a>
 <a class="toc-item toc-section-item" href="#55-バーコード2-次元コード">
 	<span>5.5 バーコード・2 次元コード</span>
 	<span class="dots"></span>
-	<span class="page-number">25</span>
+	<span class="page-number">24</span>
 </a>
 <a class="toc-item toc-section-item" href="#56-オブジェクトの選択と変形">
 	<span>5.6 オブジェクトの選択と変形</span>
 	<span class="dots"></span>
-	<span class="page-number">28</span>
+	<span class="page-number">26</span>
 </a>
 <a class="toc-item toc-section-item" href="#57-オブジェクトリスト">
 	<span>5.7 オブジェクトリスト</span>
 	<span class="dots"></span>
-	<span class="page-number">28</span>
+	<span class="page-number">26</span>
 </a>
 <a class="toc-item toc-section-item" href="#58-グループ">
 	<span>5.8 グループ</span>
 	<span class="dots"></span>
-	<span class="page-number">28</span>
+	<span class="page-number">26</span>
 </a>
 <a class="toc-item toc-section-item" href="#59-整列と分布">
 	<span>5.9 整列と分布</span>
 	<span class="dots"></span>
-	<span class="page-number">29</span>
+	<span class="page-number">27</span>
 </a>
 <a class="toc-item toc-section-item" href="#510-複合パスとパスファインダー">
 	<span>5.10 複合パスとパスファインダー</span>
 	<span class="dots"></span>
-	<span class="page-number">29</span>
+	<span class="page-number">27</span>
 </a>
 <a class="toc-item toc-section-item" href="#511-配列">
 	<span>5.11 配列</span>
 	<span class="dots"></span>
-	<span class="page-number">30</span>
+	<span class="page-number">28</span>
 </a>
 <a class="toc-item" href="#6-加工の設定">
 	<span>6. 加工の設定</span>
 	<span class="dots"></span>
-	<span class="page-number">31</span>
+	<span class="page-number">29</span>
 </a>
 <a class="toc-item toc-section-item" href="#61-レイヤー">
 	<span>6.1 レイヤー</span>
 	<span class="dots"></span>
-	<span class="page-number">31</span>
+	<span class="page-number">29</span>
 </a>
 <a class="toc-item toc-section-item" href="#62-加工パラメータ">
 	<span>6.2 加工パラメータ</span>
 	<span class="dots"></span>
-	<span class="page-number">32</span>
+	<span class="page-number">30</span>
 </a>
 <a class="toc-item toc-section-item" href="#63-ユーザ辞書">
 	<span>6.3 ユーザ辞書</span>
 	<span class="dots"></span>
-	<span class="page-number">33</span>
+	<span class="page-number">31</span>
 </a>
 <a class="toc-item toc-section-item" href="#64-塗りつぶし">
 	<span>6.4 塗りつぶし</span>
 	<span class="dots"></span>
-	<span class="page-number">34</span>
+	<span class="page-number">32</span>
 </a>
 <a class="toc-item toc-section-item" href="#65-型抜き">
 	<span>6.5 型抜き</span>
 	<span class="dots"></span>
-	<span class="page-number">35</span>
+	<span class="page-number">33</span>
 </a>
 <a class="toc-item toc-section-item" href="#66-画像の加工">
 	<span>6.6 画像の加工</span>
 	<span class="dots"></span>
-	<span class="page-number">35</span>
+	<span class="page-number">33</span>
 </a>
 <a class="toc-item toc-section-item" href="#67-パラメータテスト">
 	<span>6.7 パラメータテスト</span>
 	<span class="dots"></span>
-	<span class="page-number">37</span>
+	<span class="page-number">35</span>
 </a>
 <a class="toc-item" href="#7-可変テキスト">
 	<span>7. 可変テキスト</span>
 	<span class="dots"></span>
-	<span class="page-number">38</span>
+	<span class="page-number">36</span>
 </a>
 <a class="toc-item toc-section-item" href="#71-変数の挿入">
 	<span>7.1 変数の挿入</span>
 	<span class="dots"></span>
-	<span class="page-number">38</span>
+	<span class="page-number">36</span>
 </a>
 <a class="toc-item toc-section-item" href="#72-変数の設定画面">
 	<span>7.2 変数の設定画面</span>
 	<span class="dots"></span>
-	<span class="page-number">39</span>
+	<span class="page-number">37</span>
 </a>
 <a class="toc-item toc-section-item" href="#73-カウンタ">
 	<span>7.3 カウンタ</span>
 	<span class="dots"></span>
-	<span class="page-number">39</span>
+	<span class="page-number">37</span>
 </a>
 <a class="toc-item toc-section-item" href="#74-日付と時刻">
 	<span>7.4 日付と時刻</span>
 	<span class="dots"></span>
-	<span class="page-number">40</span>
+	<span class="page-number">38</span>
 </a>
 <a class="toc-item toc-section-item" href="#75-キーボード入力">
 	<span>7.5 キーボード入力</span>
 	<span class="dots"></span>
-	<span class="page-number">42</span>
+	<span class="page-number">40</span>
 </a>
 <a class="toc-item toc-section-item" href="#76-ファイルからの読み込み">
 	<span>7.6 ファイルからの読み込み</span>
 	<span class="dots"></span>
-	<span class="page-number">42</span>
+	<span class="page-number">40</span>
 </a>
 <a class="toc-item" href="#8-加工">
 	<span>8. 加工</span>
 	<span class="dots"></span>
-	<span class="page-number">44</span>
+	<span class="page-number">42</span>
 </a>
 <a class="toc-item toc-section-item" href="#81-加工機との接続">
 	<span>8.1 加工機との接続</span>
 	<span class="dots"></span>
-	<span class="page-number">44</span>
+	<span class="page-number">42</span>
 </a>
 <a class="toc-item toc-section-item" href="#82-赤色ガイド">
 	<span>8.2 赤色ガイド</span>
 	<span class="dots"></span>
-	<span class="page-number">44</span>
+	<span class="page-number">42</span>
 </a>
 <a class="toc-item toc-section-item" href="#83-加工の開始">
 	<span>8.3 加工の開始</span>
 	<span class="dots"></span>
-	<span class="page-number">46</span>
+	<span class="page-number">43</span>
 </a>
 <a class="toc-item toc-section-item" href="#84-加工の停止">
 	<span>8.4 加工の停止</span>
 	<span class="dots"></span>
-	<span class="page-number">47</span>
+	<span class="page-number">44</span>
 </a>
 <a class="toc-item toc-section-item" href="#85-加工回数">
 	<span>8.5 加工回数</span>
 	<span class="dots"></span>
-	<span class="page-number">47</span>
+	<span class="page-number">44</span>
 </a>
 <a class="toc-item toc-section-item" href="#86-推定時間">
 	<span>8.6 推定時間</span>
 	<span class="dots"></span>
-	<span class="page-number">47</span>
+	<span class="page-number">44</span>
 </a>
 <a class="toc-item" href="#9-設定">
 	<span>9. 設定</span>
 	<span class="dots"></span>
-	<span class="page-number">48</span>
+	<span class="page-number">45</span>
 </a>
 <a class="toc-item toc-section-item" href="#91-機械設定">
 	<span>9.1 機械設定</span>
 	<span class="dots"></span>
-	<span class="page-number">48</span>
+	<span class="page-number">45</span>
 </a>
 <a class="toc-item toc-section-item" href="#92-ユーザー設定">
 	<span>9.2 ユーザー設定</span>
 	<span class="dots"></span>
-	<span class="page-number">51</span>
+	<span class="page-number">48</span>
 </a>
 <a class="toc-item toc-section-item" href="#93-設定のエクスポートとインポート">
 	<span>9.3 設定のエクスポートとインポート</span>
 	<span class="dots"></span>
-	<span class="page-number">52</span>
+	<span class="page-number">49</span>
 </a>
 <a class="toc-item" href="#10-拡張軸">
 	<span>10. 拡張軸</span>
 	<span class="dots"></span>
-	<span class="page-number">53</span>
+	<span class="page-number">50</span>
 </a>
 <a class="toc-item toc-section-item" href="#101-回転軸の登録と選択">
 	<span>10.1 回転軸の登録と選択</span>
 	<span class="dots"></span>
-	<span class="page-number">53</span>
+	<span class="page-number">50</span>
 </a>
 <a class="toc-item toc-section-item" href="#102-回転軸での加工">
 	<span>10.2 回転軸での加工</span>
 	<span class="dots"></span>
-	<span class="page-number">54</span>
+	<span class="page-number">51</span>
 </a>
 <a class="toc-item" href="#11-外部制御">
 	<span>11. 外部制御</span>
 	<span class="dots"></span>
-	<span class="page-number">55</span>
+	<span class="page-number">52</span>
 </a>
 <a class="toc-item toc-section-item" href="#111-入出力ポート">
 	<span>11.1 入出力ポート</span>
 	<span class="dots"></span>
-	<span class="page-number">55</span>
+	<span class="page-number">52</span>
 </a>
 <a class="toc-item toc-section-item" href="#112-外部通信">
 	<span>11.2 外部通信</span>
 	<span class="dots"></span>
-	<span class="page-number">56</span>
+	<span class="page-number">53</span>
 </a>
 <a class="toc-item" href="#12-付録">
 	<span>12. 付録</span>
 	<span class="dots"></span>
-	<span class="page-number">60</span>
+	<span class="page-number">57</span>
 </a>
 <a class="toc-item toc-section-item" href="#121-レンズ補正">
 	<span>12.1 レンズ補正</span>
 	<span class="dots"></span>
-	<span class="page-number">60</span>
+	<span class="page-number">57</span>
 </a>
 <a class="toc-item toc-section-item" href="#122-キーとマウスの操作">
 	<span>12.2 キーとマウスの操作</span>
 	<span class="dots"></span>
-	<span class="page-number">62</span>
+	<span class="page-number">59</span>
 </a>
 <a class="toc-item toc-section-item" href="#123-メッセージ一覧">
 	<span>12.3 メッセージ一覧</span>
 	<span class="dots"></span>
-	<span class="page-number">63</span>
+	<span class="page-number">60</span>
 </a>
 <a class="toc-item toc-section-item" href="#124-トラブルシューティング">
 	<span>12.4 トラブルシューティング</span>
 	<span class="dots"></span>
-	<span class="page-number">64</span>
+	<span class="page-number">61</span>
 </a>
 
 
@@ -902,7 +902,6 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 </div>
 
 
-<div style="page-break-before:always"></div>
 
 
 ## 4.3 パラメータ設定
@@ -1185,8 +1184,6 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 加工したコードは、お使いのリーダーで読み取れることを必ずご確認ください。素材やレーザー出力によっては、モジュールを大きくすると読み取りやすくなる場合があります。
 
 </div>
-
-<div style="page-break-before:always"></div>
 
 <div class="subentry">セルの形</div>
 

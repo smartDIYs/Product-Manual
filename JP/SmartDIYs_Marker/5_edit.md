@@ -218,8 +218,6 @@ Illustrator のファイル（.ai）は、保存したバージョンによら�
 
 </div>
 
-<div style="page-break-before:always"></div>
-
 <div class="subentry">セルの形</div>
 
 QR Code・Micro QR・DataMatrix・Aztec は、セルの形を選択できます。

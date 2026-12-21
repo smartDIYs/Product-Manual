@@ -85,7 +85,6 @@ SmartDIYs Marker を起動すると、加工機と自動的に接続します。
 </div>
 
 
-<div style="page-break-before:always"></div>
 
 
 ## パラメータ設定
