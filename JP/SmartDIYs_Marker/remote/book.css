@@ -1,0 +1,5 @@
+/* 別冊 (外部通信コマンド) だけの見た目。build.py が本文の CSS の後に足す */
+/* 表の中の値 (false・frame など) を途中で折り返さない */
+.markdown-preview.markdown-preview td code { white-space: nowrap; }
+/* 節の見出しをページの下に取り残さない */
+.markdown-preview.markdown-preview h2 { break-after: avoid; page-break-after: avoid; }

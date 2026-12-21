@@ -147,8 +147,11 @@ def create_toc(filepath):
     with open(filepath, 'r', encoding='utf-8') as file:
         content = file.read()
 
-    with open("page_numbers.json", 'r', encoding='utf-8') as f:
-        pages = json.load(f)
+    # 初めて作る冊子にはまだ無い (build.py が 1 回目の PDF から作って、もう一度つなぐ)
+    pages = {}
+    if os.path.exists("page_numbers.json"):
+        with open("page_numbers.json", 'r', encoding='utf-8') as f:
+            pages = json.load(f)
 
     # ヘッダーと番号で検索
     header_numbers = {}

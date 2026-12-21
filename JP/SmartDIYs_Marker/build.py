@@ -93,6 +93,12 @@ def style_css():
     return "\n".join([f"{SCOPE} {{ {' '.join(own)} }}", *rules])
 
 
+def book_css():
+    """冊子だけに足す見た目 (冊子のフォルダの book.css)。無ければ何も足さない。"""
+    path = BOOK / "book.css"
+    return path.read_text(encoding="utf-8") if path.exists() else ""
+
+
 def heading_id(text):
     """MPE が見出しに付けるアンカーと同じ形 (記号を除き、小文字、空白は -)。merge.py のリンクと揃える。"""
     text = re.sub(r"<[^>]+>", "", text)
@@ -115,6 +121,7 @@ def render_html():
 <style>
 {style_css()}
 {PRINT_CSS}
+{book_css()}
 </style>
 </head>
 <body>
