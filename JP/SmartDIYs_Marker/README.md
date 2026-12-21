@@ -89,58 +89,13 @@ puppeteer:
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
-<a class="toc-item toc-section-subitem" href="#211-Windows_へのインストール">
-	<span>2.1.1 Windows へのインストール</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#212-macOS_へのインストール">
-	<span>2.1.2 macOS へのインストール</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#213-アップデート">
-	<span>2.1.3 アップデート</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#214-アンインストール">
-	<span>2.1.4 アンインストール</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
 <a class="toc-item toc-section-item" href="#22-加工機の登録">
 	<span>2.2 加工機の登録</span>
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
-<a class="toc-item toc-section-subitem" href="#221-登録の開始">
-	<span>2.2.1 登録の開始</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#222-加工機の追加">
-	<span>2.2.2 加工機の追加</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#223-加工機の識別">
-	<span>2.2.3 加工機の識別</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#224-使用する加工機の切り替え">
-	<span>2.2.4 使用する加工機の切り替え</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
 <a class="toc-item toc-section-item" href="#23-Windows_の_USB_ドライバ">
 	<span>2.3 Windows の USB ドライバ</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#231-SmartDIYsCAD_用に戻す">
-	<span>2.3.1 SmartDIYsCAD 用に戻す</span>
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
@@ -151,31 +106,6 @@ puppeteer:
 </a>
 <a class="toc-item toc-section-item" href="#31-メイン画面">
 	<span>3.1 メイン画面</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#311-加工機と加工ボタン">
-	<span>3.1.1 加工機と加工ボタン</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#312-ツールバー">
-	<span>3.1.2 ツールバー</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#313-ツール">
-	<span>3.1.3 ツール</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#314-キャンバス">
-	<span>3.1.4 キャンバス</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#315-ステータスバー">
-	<span>3.1.5 ステータスバー</span>
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
@@ -234,11 +164,6 @@ puppeteer:
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
-<a class="toc-item toc-section-subitem" href="#521-Illustrator_ファイルのインポート">
-	<span>5.2.1 Illustrator ファイルのインポート</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
 <a class="toc-item toc-section-item" href="#53-図形の作成">
 	<span>5.3 図形の作成</span>
 	<span class="dots"></span>
@@ -246,21 +171,6 @@ puppeteer:
 </a>
 <a class="toc-item toc-section-item" href="#54-テキスト">
 	<span>5.4 テキスト</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#541-単線フォント">
-	<span>5.4.1 単線フォント</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#542-縦組み">
-	<span>5.4.2 縦組み</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#543-円弧テキスト">
-	<span>5.4.3 円弧テキスト</span>
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
@@ -281,11 +191,6 @@ puppeteer:
 </a>
 <a class="toc-item toc-section-item" href="#58-グループ">
 	<span>5.8 グループ</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#581-グループ内の編集">
-	<span>5.8.1 グループ内の編集</span>
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
@@ -369,11 +274,6 @@ puppeteer:
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
-<a class="toc-item toc-section-subitem" href="#741-コード表">
-	<span>7.4.1 コード表</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
 <a class="toc-item toc-section-item" href="#75-キーボード入力">
 	<span>7.5 キーボード入力</span>
 	<span class="dots"></span>
@@ -429,26 +329,6 @@ puppeteer:
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
-<a class="toc-item toc-section-subitem" href="#911-基本">
-	<span>9.1.1 基本</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#912-レンズ">
-	<span>9.1.2 レンズ</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#913-出力マップ">
-	<span>9.1.3 出力マップ</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#914-ポート">
-	<span>9.1.4 ポート</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
 <a class="toc-item toc-section-item" href="#92-ユーザー設定">
 	<span>9.2 ユーザー設定</span>
 	<span class="dots"></span>
@@ -489,21 +369,6 @@ puppeteer:
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>
-<a class="toc-item toc-section-subitem" href="#1121-通信の形式">
-	<span>11.2.1 通信の形式</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#1122-コマンド一覧">
-	<span>11.2.2 コマンド一覧</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#1123-エラーコード">
-	<span>11.2.3 エラーコード</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
 <a class="toc-item" href="#12-付録">
 	<span>12. 付録</span>
 	<span class="dots"></span>
@@ -526,21 +391,6 @@ puppeteer:
 </a>
 <a class="toc-item toc-section-item" href="#124-トラブルシューティング">
 	<span>12.4 トラブルシューティング</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#1241-接続のトラブル">
-	<span>12.4.1 接続のトラブル</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#1242-赤色ガイドのトラブル">
-	<span>12.4.2 赤色ガイドのトラブル</span>
-	<span class="dots"></span>
-	<span class="page-number">0</span>
-</a>
-<a class="toc-item toc-section-subitem" href="#1243-仕上がりのトラブル">
-	<span>12.4.3 仕上がりのトラブル</span>
 	<span class="dots"></span>
 	<span class="page-number">0</span>
 </a>

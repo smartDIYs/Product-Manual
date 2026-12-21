@@ -169,8 +169,9 @@ def create_toc(filepath):
         if hashes == "##":
             class_name = "toc-item toc-section-item"
 
+        # 目次は「章.節」(##) まで。### は載せない
         if hashes == "###":
-            class_name = "toc-item toc-section-subitem"
+            continue
 
         page_number = 0
         for section, page in pages.items():
