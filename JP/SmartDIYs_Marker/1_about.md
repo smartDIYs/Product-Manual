@@ -6,7 +6,7 @@
 ご利用前に、本書と加工機本体の製品マニュアルを必ずお読みください。
 
 
-## SmartDIYs Marker の特徴
+## SmartDIYs Marker について
 
 SmartDIYs Marker は、SmartDIYs のレーザーマーカー専用のソフトウェアで、刻印データの作成から加工までを 1 つの画面で行えます。
 
